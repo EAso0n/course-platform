@@ -1,0 +1,7 @@
+.env
+courses.db
+test.db
+__pycache__/
+*.pyc
+tests/
+.git/
